@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shiv Om Sharma — BTech CSE student and aspiring developer." />
+  <title>Shiv Om Sharma | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home">S<span>.</span>O<span>.</span>S</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+        <a href="#projects">Projects</a><a href="#contact">Contact</a>
+      </div>
+      <a class="nav-github" href="https://github.com/shivomsharma0707" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> BTECH CSE · SECOND YEAR</p>
+        <h1>Hi, I'm <span>Shiv Om Sharma.</span><br> I build things for the web.</h1>
+        <p class="hero-text">I'm a Computer Science and Engineering student learning web development, programming and problem-solving—one project at a time.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my projects <span>↗</span></a>
+          <a class="button secondary" href="https://github.com/shivomsharma0707" target="_blank" rel="noopener noreferrer">Visit GitHub</a>
+        </div>
+        <div class="hero-meta"><span>Based in India</span><span>·</span><span>Learning by building</span></div>
+      </div>
+      <div class="hero-art" aria-label="Decorative code illustration">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="code-window">
+          <div class="window-top"><i></i><i></i><i></i><span>hello-world.js</span></div>
+          <pre><code><b>const</b> developer = {
+  name: <em>"Shiv Om Sharma"</em>,
+  branch: <em>"CSE"</em>,
+  year: <em>2</em>,
+  passion: <em>"Building"</em>
+};
+
+<b>function</b> create() {
+  <b>return</b> "something great";
+}</code></pre>
+        </div>
+        <div class="floating-tag tag-html">HTML</div><div class="floating-tag tag-js">JS</div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading"><p class="eyebrow">A LITTLE INTRO</p><h2>About <span>me</span></h2></div>
+      <div class="about-card">
+        <div class="about-mark">S<span>O</span>S</div>
+        <div><h3>Curious student. Future developer.</h3>
+          <p>My name is Shiv Om Sharma. I'm a second-year BTech student in the Computer Science and Engineering (CSE) branch. I'm developing my skills in programming and frontend development, and I enjoy turning ideas into useful projects.</p>
+          <p>I'm currently focused on strengthening my fundamentals and building practical projects that help me learn.</p>
+          <a class="text-link" href="https://github.com/shivomsharma0707" target="_blank" rel="noopener noreferrer">See my GitHub profile ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="skills">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">WHAT I'M LEARNING</p><h2>My <span>skills</span></h2></div>
+        <div class="skills-grid">
+          <div class="skill"><span class="skill-icon">5</span><div><h3>HTML5</h3><p>Page structure and semantic markup</p></div></div>
+          <div class="skill"><span class="skill-icon">✦</span><div><h3>CSS3</h3><p>Layouts, styling and responsive design</p></div></div>
+          <div class="skill"><span class="skill-icon">JS</span><div><h3>JavaScript</h3><p>Interactivity and programming basics</p></div></div>
+          <div class="skill"><span class="skill-icon">C</span><div><h3>C Programming</h3><p>Core programming concepts</p></div></div>
+          <div class="skill"><span class="skill-icon">Py</span><div><h3>Python</h3><p>Syntax, logic and problem-solving</p></div></div>
+          <div class="skill"><span class="skill-icon">DS</span><div><h3>Data Structures</h3><p>Learning algorithms and DSA concepts</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading project-heading"><div><p class="eyebrow">SOME THINGS I'VE BUILT</p><h2>Featured <span>projects</span></h2></div><p class="heading-note">Five beginner-friendly projects made with HTML, CSS and JavaScript.</p></div>
+      <div class="projects-grid">
+        <article class="project-card"><div class="project-visual visual-calc"><div class="mini-calculator"><small>CASIO</small><strong id="calcPreview">12 + 08</strong><div class="calc-keys"><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div><div class="project-info"><p class="project-number">01 / JAVASCRIPT</p><h3>Smart Calculator</h3><p>Perform everyday calculations with a clean, simple interface.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div><a href="projects/calculator/index.html">View project ↗</a></div></article>
+        <article class="project-card"><div class="project-visual visual-todo"><div class="todo-paper"><b>My Tasks</b><p>✓ Learn HTML</p><p>✓ Practice CSS</p><p>○ Build something</p></div></div><div class="project-info"><p class="project-number">02 / JAVASCRIPT</p><h3>To-Do List</h3><p>Add tasks, mark them complete and keep track of your day.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div><a href="projects/todo/index.html">View project ↗</a></div></article>
+        <article class="project-card"><div class="project-visual visual-clock"><div class="clock-face"><span id="clockPreview">09:41</span><small>TIME TO FOCUS</small></div></div><div class="project-info"><p class="project-number">03 / JAVASCRIPT</p><h3>Digital Clock</h3><p>A live digital clock that displays the current local time.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div><a href="projects/clock/index.html">View project ↗</a></div></article>
+        <article class="project-card"><div class="project-visual visual-weather"><div class="weather-tile"><span>☀</span><b>28°</b><small>YOUR WEATHER</small></div></div><div class="project-info"><p class="project-number">04 / JAVASCRIPT</p><h3>Weather App</h3><p>A weather search interface. Add an API key to fetch live weather data.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div><a href="projects/weather/index.html">View project ↗</a></div></article>
+        <article class="project-card"><div class="project-visual visual-student"><div class="student-sheet"><b>STUDENT RECORDS</b><p>STUDENT <span>MARKS</span></p><hr><p>Shiv <span>92</span></p><p>Aarav <span>86</span></p><p>Riya <span>95</span></p></div></div><div class="project-info"><p class="project-number">05 / JAVASCRIPT</p><h3>Student Manager</h3><p>Add student names and marks, then view or delete saved records.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div><a href="projects/students/index.html">View project ↗</a></div></article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact"><div class="container contact-inner"><p class="eyebrow">LET'S CONNECT</p><h2>Have an idea? Let's <span>build it.</span></h2><p>I'm learning, creating and always open to connecting with fellow learners and developers.</p><div class="contact-actions"><a class="button primary" href="https://github.com/shivomsharma0707" target="_blank" rel="noopener noreferrer">GitHub profile ↗</a><a class="button secondary" href="mailto:">Email me</a></div></div></section>
+  </main>
+  <footer class="footer container"><a class="brand" href="#home">S<span>.</span>O<span>.</span>S</a><p>Designed & built by Shiv Om Sharma · <span id="year"></span></p><a href="https://github.com/shivomsharma0707" target="_blank" rel="noopener noreferrer">@shivomsharma0707 ↗</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
